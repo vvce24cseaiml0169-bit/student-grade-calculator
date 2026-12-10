@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: ''
+                    url: 'https://github.com/vvce24cseaiml0169-bit/student-grade-calculator.git'
             }
         }
 
@@ -24,7 +24,7 @@ pipeline {
         stage('Docker Image Build') {
             steps {
                 echo 'Building Docker image...'
-                bat 'docker build -t vijaycp12/jenkins-docker:build-%BUILD_NUMBER% .'
+                bat 'docker build -t lokamani/jenkins-java-pipe:build-%BUILD_NUMBER% .'
             }
         }
 
